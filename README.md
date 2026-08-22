@@ -23,7 +23,7 @@ Build and Test
 Like other code in the CTkit, this project is designed for a Linux
 system.
 
-THis is a FORTRAN program which requires the gfortran compiler.
+This is a FORTRAN program which requires the gfortran compiler.
 
 To assure you have the dependencies installed:
 
@@ -75,7 +75,7 @@ accomplish this.
 Acknowledgements
 ----------------
 
-This is program represents a small modification to fortran programs
+This program represents a small modification to fortran programs
 originally developed for the PENELOPE software system and later
 adopted by the MC-GPU project.
 
