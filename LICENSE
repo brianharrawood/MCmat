@@ -1,5 +1,30 @@
-                    GNU GENERAL PUBLIC LICENSE
-                       Version 2, June 1991
+============================================================
+Original Licenses - included with MCmat
+
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+C --Copyright notice from tables.f and penelope.f:                     C
+C                                                                      C
+C  PENELOPE/PENGEOM (version 2006)                                     C
+C  Copyright (c) 2001-2006                                             C
+C  Universitat de Barcelona                                            C
+C                                                                      C
+C  Permission to use, copy, modify, distribute and sell this software  C
+C  and its documentation for any purpose is hereby granted without     C
+C  fee, provided that the above copyright notice appears in all        C
+C  copies and that both that copyright notice and this permission      C
+C  notice appear in all supporting documentation. The Universitat de   C
+C  Barcelona makes no representations about the suitability of this    C
+C  software for any purpose. It is provided 'as is' without express    C
+C  or implied warranty.                                                C
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+
+
+
+============================================================
+License for MCmat
+
+		      GNU GENERAL PUBLIC LICENSE
+			 Version 2, June 1991
 
  Copyright (C) 1989, 1991 Free Software Foundation, Inc.,
  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
@@ -337,3 +362,4 @@ proprietary programs.  If your program is a subroutine library, you may
 consider it more useful to permit linking proprietary applications with the
 library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.
+
